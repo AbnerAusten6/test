@@ -1,0 +1,73 @@
+// src/layout/layout.less
+
+// 全局样式重置
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+
+  // 侧边栏样式
+  .ant-layout-sider {
+    background: #001529;
+    flex: 0 0 200px !important; // 固定宽度
+    max-width: 200px !important;
+    min-width: 200px !important;
+    width: 200px !important;
+    
+    .logo {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 18px;
+      background: #002140;
+    }
+  }
+
+  // 右侧内容区域
+  .ant-layout {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  // 头部样式
+  .ant-layout-header {
+    flex: 0 0 auto;
+    padding: 0 20px;
+    height: 64px;
+    line-height: 64px;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0, 21, 41, 0.08);
+  }
+
+  // 内容区域
+  .ant-layout-content {
+    flex: 1;
+    padding: 20px;
+    background: #f0f2f5;
+    overflow: auto;
+  }
+
+  // 内容卡片
+  .content-card {
+    background: #fff;
+    padding: 20px;
+    min-height: 100%;
+    border-radius: 2px;
+  }
+
+  // 底部样式
+  .ant-layout-footer {
+    flex-shrink: 0;
+    padding: 16px 20px;
+    background: #f0f2f5;
+    text-align: center;
+  }
+}
